@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Storybook Component Library
 
 A beginner-friendly React + Storybook design system built for Component Driven Development.
@@ -45,3 +46,4 @@ Use the **Theme** dropdown in the top Storybook toolbar to switch between **Ligh
    ```bash
    npx chromatic --project-token=<YOUR_PROJECT_TOKEN>
    ```
+
