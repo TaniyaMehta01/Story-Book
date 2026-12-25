@@ -1,0 +1,39 @@
+.app-shell {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  padding: 32px;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.app-section {
+  margin-bottom: 36px;
+}
+
+.app-section h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+}
+
+.app-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}

@@ -1,0 +1,77 @@
+.ui-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 360px;
+  font-family: var(--font-family);
+}
+
+.ui-input-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ui-input-required {
+  color: var(--danger);
+  margin-left: 4px;
+}
+
+.ui-input {
+  padding: 10px 14px;
+  font-size: 15px;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ui-input::placeholder {
+  color: var(--text-muted);
+}
+
+.ui-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.ui-input--error {
+  border-color: var(--danger);
+}
+
+.ui-input--error:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+.ui-input--success {
+  border-color: var(--success);
+}
+
+.ui-input--success:focus {
+  border-color: var(--success);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+}
+
+.ui-input:disabled {
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.ui-input-message {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.ui-input-message--error {
+  color: var(--danger);
+}
+
+.ui-input-message--success {
+  color: var(--success);
+}
